@@ -2,12 +2,8 @@ import { useEffect, useState, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { FaAward, FaTimes, FaChevronLeft, FaChevronRight } from 'react-icons/fa';
 
-import ciscoJsEssentials from '../assets/images/cisco_js_essentials.jpg';
-import ciscoCcnaEnsa from '../assets/images/cisco_ccna_ensa.jpg';
-import ciscoCybersecurity from '../assets/images/cisco_cybersecurity.jpg';
-import ciscoDataAnalytics from '../assets/images/cisco_data_analytics.jpg';
-import ciscoCcnaSrwe from '../assets/images/cisco_ccna_srwe.jpg';
-import ciscoCcnaItn from '../assets/images/cisco_ccna_itn.jpg';
+import kavyaCybersecurity from '../assets/images/kavya_cybersecurity.jpg';
+import kavyaDataScience from '../assets/images/kavya_data_science.jpg';
 
 function toPoints(text) {
   return text
@@ -19,51 +15,19 @@ function toPoints(text) {
 
 const certificates = [
   {
-    title: 'JavaScript Essentials 1',
-    issuer: 'Cisco Networking Academy',
-    image: ciscoJsEssentials,
-    summary: 'Mastered the fundamentals of JavaScript programming, including syntax, data structures, and core programming concepts.',
-    details: 'Completed the JavaScript Essentials 1 course through Cisco Networking Academy. This course provided a strong foundation in JavaScript, covering fundamental concepts such as operators, variables, data types, control structures, and loops. Gained practical experience in writing algorithms, debugging, and understanding the core mechanics of the JavaScript language, which is essential for web development.',
-    platform: 'Cisco Networking Academy',
-  },
-  {
-    title: 'CCNAv7: Enterprise Networking, Security, and Automation',
-    issuer: 'Cisco Networking Academy',
-    image: ciscoCcnaEnsa,
-    summary: 'Learned advanced enterprise networking concepts including OSPF architecture, network security, and network automation principles.',
-    details: 'Successfully completed the CCNAv7: Enterprise Networking, Security, and Automation course. The curriculum focused on deploying and configuring scalable networks using OSPF, implementing network security measures, and exploring modern network automation. Gained practical skills in configuring enterprise routers and switches, understanding wide area network (WAN) technologies, and applying security concepts to mitigate threats.',
-    platform: 'Cisco Networking Academy',
-  },
-  {
     title: 'Introduction to Cybersecurity',
     issuer: 'Cisco Networking Academy',
-    image: ciscoCybersecurity,
+    image: kavyaCybersecurity,
     summary: 'Explored the fundamentals of cybersecurity, including protecting personal data, network security principles, and identifying cyber threats.',
     details: 'Completed the Introduction to Cybersecurity program offered by Cisco Networking Academy. This course introduced the global landscape of cybersecurity, covering the latest security trends, threat detection, and mitigation strategies. Learned about the importance of protecting organizational and personal data, principles of cryptography, and best practices for securing networks and devices against malicious attacks.',
     platform: 'Cisco Networking Academy',
   },
   {
-    title: 'Data Analytics Essentials',
+    title: 'Introduction to Data Science',
     issuer: 'Cisco Networking Academy',
-    image: ciscoDataAnalytics,
-    summary: 'Gained foundational knowledge in data analysis, data visualization, and using tools to derive actionable insights from datasets.',
-    details: 'Successfully completed the Data Analytics Essentials course. This program covered the entire data analysis process, from data collection and cleaning to visualization and interpretation. Learned how to utilize data analysis tools and techniques to identify patterns, solve problems, and make informed, data-driven decisions that are increasingly vital in today\'s technology landscape.',
-    platform: 'Cisco Networking Academy',
-  },
-  {
-    title: 'CCNAv7: Switching, Routing, and Wireless Essentials',
-    issuer: 'Cisco Networking Academy',
-    image: ciscoCcnaSrwe,
-    summary: 'Acquired skills in configuring and troubleshooting routers and switches, and implementing VLANs and wireless networks.',
-    details: 'Completed the CCNAv7: Switching, Routing, and Wireless Essentials course. This course provided hands-on experience in configuring and maintaining foundational network infrastructure. Key topics included VLAN configuration, Inter-VLAN routing, Spanning Tree Protocol (STP), and foundational wireless networking. Developed the ability to build and troubleshoot local area networks (LANs) to ensure efficient and secure communication.',
-    platform: 'Cisco Networking Academy',
-  },
-  {
-    title: 'CCNAv7: Introduction to Networks',
-    issuer: 'Cisco Networking Academy',
-    image: ciscoCcnaItn,
-    summary: 'Learned the architecture, structure, functions, components, and models of the Internet and other computer networks.',
-    details: 'Completed the CCNAv7: Introduction to Networks course through Cisco Networking Academy. This course introduced the architecture, structure, functions, components, and models of the Internet and computer networks. Achieved a solid understanding of how networks operate and how to build simple local area networks (LANs), perform basic configurations for routers and switches, and implement Internet Protocol (IP).',
+    image: kavyaDataScience,
+    summary: 'Gained foundational knowledge in data science concepts, including data collection, analysis, and the importance of data-driven decision making.',
+    details: 'Successfully completed the Introduction to Data Science course. This program introduced the core concepts of data science, exploring how data is collected, processed, and analyzed to uncover valuable insights. Gained an understanding of the data science lifecycle, common tools and techniques used by data scientists, and how data analytics can be applied to solve real-world problems across various industries.',
     platform: 'Cisco Networking Academy',
   },
 ];
