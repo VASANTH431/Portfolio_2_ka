@@ -4,10 +4,10 @@ import emailjs from '@emailjs/browser';
 import { FaEnvelope, FaPhone, FaLinkedin, FaGithub } from 'react-icons/fa';
 
 const contactInfo = [
-  { icon: <FaEnvelope />, label: 'Email', value: 'vasanthc1177@gmail.com', href: 'mailto:vasanthc1177@gmail.com' },
-  { icon: <FaPhone />, label: 'Phone', value: '+91 9047442882', href: 'tel:+919047442882' },
-  { icon: <FaLinkedin />, label: 'LinkedIn', value: 'linkedin.com/in/vasanth-c-2ba52a2a5', href: 'https://www.linkedin.com/in/vasanth-c-2ba52a2a5/' },
-  { icon: <FaGithub />, label: 'GitHub', value: 'github.com/VASANTH431', href: 'https://github.com/VASANTH431' },
+  { icon: <FaEnvelope />, label: 'Email', value: '26kavyas03@gmail.com', href: 'mailto:26kavyas03@gmail.com' },
+  { icon: <FaPhone />, label: 'Phone', value: '+91 7639026120', href: 'tel:+917639026120' },
+  { icon: <FaLinkedin />, label: 'LinkedIn', value: 'linkedin.com/in/kavya-s-83b717331', href: 'https://www.linkedin.com/in/kavya-s-83b717331/' },
+  { icon: <FaGithub />, label: 'GitHub', value: 'github.com/26-kavya', href: 'https://github.com/26-kavya' },
 ];
 
 const inputClass =
@@ -110,7 +110,7 @@ export default function Contact() {
             <div>
               <label className="block text-sm font-medium text-[#2c2118] mb-1.5">Email</label>
               <input type="email" name="email" value={form.email} onChange={handleChange}
-                required placeholder="vasanthc1177@gmail.com" className={inputClass} />
+                required placeholder="26kavyas03@gmail.com" className={inputClass} />
             </div>
             <div>
               <label className="block text-sm font-medium text-[#2c2118] mb-1.5">Message</label>

@@ -39,7 +39,7 @@ export default function Navbar() {
             style={{ fontFamily: 'Poppins, sans-serif' }}
             onClick={() => scrollTo('home')}
           >
-            Vasanth<span className="text-[#2c2118]"> C</span>
+            Kavya<span className="text-[#2c2118]"> S</span>
           </span>
         </div>
 

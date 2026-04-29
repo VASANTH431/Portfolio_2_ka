@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 
 const messages = [
-  "Hi! Welcome to Vasanth's portfolio.",
+  "Hi! Welcome to Kavya's portfolio.",
   'Check out the projects section.',
   'I can follow your cursor a little.',
   'Want to explore my skills or certificates?',
@@ -197,22 +197,22 @@ export default function HomeAssistant() {
 
     setTimeout(() => {
       const lowerInput = userMessage.text.toLowerCase();
-      let botResponse = "I'm not sure about that. Try asking about Vasanth's skills, projects, certificates, or contact info!";
+      let botResponse = "I'm not sure about that. Try asking about Kavya's skills, projects, certificates, or contact info!";
 
       if (lowerInput.includes('skill') || lowerInput.includes('tech') || lowerInput.includes('stack')) {
-        botResponse = "Vasanth is skilled in the MERN stack (MongoDB, Express, React, Node.js), JavaScript, Tailwind CSS, and more. Check out the Skills section for a full list!";
+        botResponse = "Kavya is skilled in the MERN stack (MongoDB, Express, React, Node.js), JavaScript, Tailwind CSS, and more. Check out the Skills section for a full list!";
       } else if (lowerInput.includes('project') || lowerInput.includes('work') || lowerInput.includes('build')) {
-        botResponse = "Vasanth has recently built a Web Application for Domestic Services and a Cost Optimization Dashboard. You can view them in the Projects section.";
+        botResponse = "Kavya has recently built a Web Application for Domestic Services and a Cost Optimization Dashboard. You can view them in the Projects section.";
       } else if (lowerInput.includes('contact') || lowerInput.includes('email') || lowerInput.includes('hire')) {
-        botResponse = "You can contact Vasanth at vasanthc1177@gmail.com or through the Contact section form. He's currently open to new opportunities!";
+        botResponse = "You can contact Kavya at 26kavyas03@gmail.com or through the Contact section form. She's currently open to new opportunities!";
       } else if (lowerInput.includes('about') || lowerInput.includes('who') || lowerInput.includes('background')) {
-        botResponse = "Vasanth is a software developer with a strong interest in building full-stack applications using modern technologies like React and Node.js.";
+        botResponse = "Kavya is a software developer with a strong interest in building full-stack applications using modern technologies like React and Node.js.";
       } else if (lowerInput.includes('resume') || lowerInput.includes('cv') || lowerInput.includes('download')) {
-        botResponse = "You can download or view Vasanth's updated resume directly from the Resume section.";
+        botResponse = "You can download or view Kavya's updated resume directly from the Resume section.";
       } else if (lowerInput.includes('cert') || lowerInput.includes('course') || lowerInput.includes('cisco')) {
-        botResponse = "Vasanth holds 6 certifications from Cisco Networking Academy, including CCNAv7 (various modules), Cybersecurity, and Data Analytics. Check out the Certificates section!";
+        botResponse = "Kavya holds 6 certifications from Cisco Networking Academy, including CCNAv7 (various modules), Cybersecurity, and Data Analytics. Check out the Certificates section!";
       } else if (lowerInput.includes('hello') || lowerInput.includes('hi') || lowerInput.includes('hey')) {
-        botResponse = "Hello there! How can I help you explore Vasanth's portfolio today?";
+        botResponse = "Hello there! How can I help you explore Kavya's portfolio today?";
       }
 
       setChatHistory((prev) => [...prev, { role: 'assistant', text: botResponse }]);
@@ -275,7 +275,7 @@ export default function HomeAssistant() {
                 <div className="max-h-[220px] overflow-y-auto mb-3 pr-1 space-y-3 flex flex-col text-xs" ref={chatScrollRef} style={{ scrollbarWidth: 'thin', scrollbarColor: '#e6d5c4 transparent' }}>
                   {chatHistory.length === 0 && (
                     <div className="bg-[#f8eee5] border border-[#e6d5c4] self-start p-2.5 rounded-xl rounded-tl-sm max-w-[90%]">
-                      <p className="leading-relaxed">Ask me anything about Vasanth's portfolio!</p>
+                      <p className="leading-relaxed">Ask me anything about Kavya's portfolio!</p>
                     </div>
                   )}
 

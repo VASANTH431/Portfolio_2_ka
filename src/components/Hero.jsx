@@ -2,8 +2,8 @@ import { useRef } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 import { FaGithub, FaHackerrank, FaLinkedin } from 'react-icons/fa';
 import { SiLeetcode } from 'react-icons/si';
-import heroImg from '../assets/images/vasanth_hero.png';
-import resumeFile from '../assets/files/Vasanth_C_Resume.pdf';
+import heroImg from '../assets/images/kavya_hero.png';
+import resumeFile from '../assets/files/Kavya_S_Resume.pdf';
 import FloatingIcons from './FloatingIcons';
 
 /* ── Sequenced entry variants ── */
@@ -96,7 +96,7 @@ export default function Hero() {
             className="font-bold text-[#2c2118] mb-3 leading-tight"
             style={{ fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', fontFamily: 'Poppins, sans-serif' }}
           >
-            Hi, I'm <span className="text-[#c96f3a]">Vasanth</span>
+            Hi, I'm <span className="text-[#c96f3a]">Kavya</span>
           </motion.h1>
 
           <motion.h2 variants={fadeUp}
@@ -114,10 +114,9 @@ export default function Hero() {
           <motion.div variants={fadeUp}
             className="flex gap-6 justify-center md:justify-start mb-8">
             {[
-              { href: 'https://www.linkedin.com/in/vasanth-c-2ba52a2a5/', Icon: FaLinkedin },
-              { href: 'https://leetcode.com/u/vasanth431/', Icon: SiLeetcode },
-              { href: 'https://github.com/VASANTH431', Icon: FaGithub },
-              { href: 'https://www.hackerrank.com/profile/vasanthc11771', Icon: FaHackerrank },
+              { href: 'https://www.linkedin.com/in/kavya-s-83b717331/', Icon: FaLinkedin },
+              { href: 'https://leetcode.com/u/Kavy_26/', Icon: SiLeetcode },
+              { href: 'https://github.com/26-kavya', Icon: FaGithub },
             ].map(({ href, Icon }) => (
               <motion.a key={href} href={href} target="_blank" rel="noreferrer"
                 className="text-[#2c2118] hover:text-[#c96f3a] transition-colors duration-200"
@@ -194,7 +193,7 @@ export default function Hero() {
             />
             <motion.img
               src={heroImg}
-              alt="Vasanth"
+              alt="Kavya"
               className="absolute left-1/2 bottom-[52px] z-20 w-[88%] md:w-[92%] max-h-full -translate-x-1/2 object-contain drop-shadow-[0_28px_55px_rgba(15,23,42,0.16)] [mask-image:radial-gradient(ellipse_at_center,black_50%,black_66%,transparent_86%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,black_50%,black_66%,transparent_86%)]"
               animate={{ y: [0, -10, 0], rotate: [0, -1, 0] }}
               transition={{ duration: 4.4, repeat: Infinity, ease: 'easeInOut' }}

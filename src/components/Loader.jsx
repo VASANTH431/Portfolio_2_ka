@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function Loader({ done }) {
-  const name = "VASANTH".split("");
+  const name = "KAVYA".split("");
 
   return (
     <AnimatePresence>

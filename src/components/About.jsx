@@ -77,7 +77,7 @@ export default function About() {
 
             <div className="relative space-y-4 leading-relaxed text-[#6d5a4c]">
               <p>
-                Hello! I am <span className="font-semibold text-[#c96f3a]">Vasanth</span>, a software
+                Hello! I am <span className="font-semibold text-[#c96f3a]">Kavya</span>, a software
                 developer with a strong interest in building full-stack applications using modern
                 technologies.
               </p>

@@ -1,9 +1,9 @@
 import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa';
 
 const socials = [
-  { icon: <FaGithub />, href: 'https://github.com/VASANTH431', label: 'GitHub' },
-  { icon: <FaLinkedin />, href: 'https://www.linkedin.com/in/vasanth-c-2ba52a2a5/', label: 'LinkedIn' },
-  { icon: <FaEnvelope />, href: 'mailto:vasanthc1177@gmail.com', label: 'Email' },
+  { icon: <FaGithub />, href: 'https://github.com/26-kavya', label: 'GitHub' },
+  { icon: <FaLinkedin />, href: 'https://www.linkedin.com/in/kavya-s-83b717331/', label: 'LinkedIn' },
+  { icon: <FaEnvelope />, href: 'mailto:26kavyas03@gmail.com', label: 'Email' },
 ];
 
 export default function Footer() {
@@ -21,7 +21,7 @@ export default function Footer() {
           className="text-2xl font-bold text-[#c96f3a] tracking-tight cursor-pointer hover:text-[#a7542a] transition-colors" 
           style={{ fontFamily: 'Poppins, sans-serif' }}
         >
-          Vasanth<span className="text-[#2c2118]">.</span>
+          Kavya<span className="text-[#2c2118]">.</span>
         </span>
 
         {/* Socials */}
@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
 
         <p className="text-[#8c7665] text-sm font-medium mt-2">
-          &#169; {new Date().getFullYear()} Vasanth. All Rights Reserved.
+          &#169; {new Date().getFullYear()} Kavya. All Rights Reserved.
         </p>
       </div>
     </footer>
